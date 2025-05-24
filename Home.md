@@ -9,10 +9,13 @@ In the below picture you can see the list of addon options that this addon provi
 
 ![Addon Options](https://github.com/user-attachments/assets/456abd49-5b20-44c5-82e7-e04452976f08)
 
-* **Enable Notifications:** TBA
-* **Tell Instigator:** TBA
-* **Tell Victim:** TBA
-* **Tell Admin:** TBA
+* **Enable Notifications:** Should the friendly fire notifications be enabled? If not then the friendly fire incidents will still be logged to the RPT.
+* **Tell Instigator:** Should the instigator be notified of his friendly fire incident and who he damaged?
+* **Tell Victim:** Should the victim be informed of his friendly fire incident and who damaged him?
+* **Tell Admin:** Should the logged in admin be notified of the friendly fire incident? This includes the name of the instigator and victim.
 
 ## Tracking AI
-TBA
+If you wish to track friendly fire on an AI unit simply run the following code on it locally:
+```sqf
+[this,true] call FFPP_fnc_addEH;
+```
